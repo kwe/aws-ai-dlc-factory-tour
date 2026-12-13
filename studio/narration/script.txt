@@ -1,0 +1,43 @@
+Hi, I’m Maya. I lead quality here at the AI-DLC factory.
+Today we’re building a shipping notification.
+Sounds simple, doesn’t it? Let me show you what can go wrong.
+
+Here’s how the AWS AI-driven development life cycle works.
+Inception is where we agree on what the customer needs.
+In Construction, we build and test it. In Operations, we watch it in use.
+At each stop, AI proposes a next step. My team can approve it or send it back.
+
+Our customer wants an email when their parcel ships.
+AI suggests sending it as soon as we print the label.
+But look at that box. It’s still sitting here.
+So I change the requirement. Wait for the carrier’s first scan, then send one email with a tracking link.
+
+On this board, AI has split the job into two units of work.
+The first reads the scan. The second sends the email.
+Before we approve the plan, I check that both use the same shipment ID.
+That’s how we’ll recognise a repeat scan.
+
+Now we’re at the assembly bench.
+I ask the engineers, what if two identical scans arrive together?
+Both could see an empty delivery log and send an email.
+So we change the design. Only one worker can claim a shipment at a time.
+
+AI drafts the code and tests. Our engineer checks them line by line.
+See that shipment ID? We use it as a key.
+If the email service times out, we try again with the same key.
+That lets the service recognise the retry and avoid sending a second email.
+
+Time for my favourite part. Let’s try to break it.
+First, I print a label. No email.
+Now I send two copies of the same scan at once.
+The log shows just one email, and there’s the tracking link. That’s a pass.
+
+In version one, our team handles the rollout.
+We start small and measure how long each email takes to arrive.
+See that spike? I’d pause the rollout and ask AI to check for a queue building up.
+Our operator decides whether to roll back.
+
+Before I sign off, I go back to the work order.
+Did we build what we promised? One carrier scan, one email, one tracking link.
+I check the test results and confirm who’s watching the release.
+AI helped us build it. We’re responsible for shipping it.

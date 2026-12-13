@@ -1,0 +1,7 @@
+* text=auto
+*.mp4 binary
+*.mp3 binary
+*.wav binary
+*.webp binary
+*.png binary
+index.html -diff -text

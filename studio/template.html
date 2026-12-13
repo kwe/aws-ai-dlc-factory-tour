@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="data:,"><title>The AI-DLC Factory | AWS AI-DLC v1</title>
+<style>@font-face{font-family:Inter;src:url(data:font/woff2;base64,FONT_HERE);font-weight:100 900} CSS_HERE</style>
+</head>
+<body>
+<div id="stage" role="img"></div>
+<header>
+ <div class="brand"><svg viewBox="0 0 90 54" width="80" aria-label="AWS" role="img"><text x="1" y="30" fill="currentColor" font-family="Arial,sans-serif" font-weight="600" font-size="48" letter-spacing="-2.4" textLength="82" lengthAdjust="spacingAndGlyphs">aws</text><path d="M1 37Q39 56 78 40Q82 39 79 43Q41 66 1 39Q-1 37 1 37M70 36Q81 31 87 35Q89 42 81 49Q79 50 80 47Q84 39 82 38Q80 37 70 38Q68 38 70 36" fill="#ff9400"/></svg><b>AI-DLC v1</b></div>
+ <button id="voice" aria-label="Mute Maya" title="Mute Maya (M)"></button>
+ <button id="cc" aria-pressed="false" aria-label="Captions" title="Captions (C)"><svg viewBox="0 0 26 24" aria-hidden="true"><rect x="1" y="4" width="24" height="16" rx="3"/><path d="M10.8 9.3a3.5 3.5 0 1 0 0 5.4 M20.3 9.3a3.5 3.5 0 1 0 0 5.4"/></svg></button>
+ <button id="chapters" aria-label="Chapters"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="8" height="8" rx="1.4"/><rect x="14" y="2" width="8" height="8" rx="1.4"/><rect x="2" y="14" width="8" height="8" rx="1.4"/><rect x="14" y="14" width="8" height="8" rx="1.4"/></svg>Chapters</button>
+ <button id="full" aria-label="Enter fullscreen"><svg viewBox="0 0 24 24"><path d="M3 9V3H9 M15 3H21V9 M21 15V21H15 M9 21H3V15"/></svg></button>
+</header>
+<main>
+ <div id="copy" aria-live="polite"><small></small><h1>The AI-DLC<br>Factory<span>.</span></h1><p>How humans and AI build software<br>together, from intent to operations.</p></div>
+ <div id="actions"><button id="play"><svg viewBox="0 0 20 20"><path d="M4 3Q4 1 6 2L18 9Q19 10 18 11L6 18Q4 19 4 17Z" fill="currentColor" stroke="none"/></svg>Play presentation</button><button id="review" hidden></button></div>
+</main>
+<div id="subtitles" hidden></div>
+<audio id="maya" preload="auto" src="data:audio/mpeg;base64,MAYA_TRACK"></audio>
+<footer>
+ <div id="pos"><b>01</b> <span>/</span> 09</div><div id="rail"></div>
+ <button id="prev" aria-label="Previous slide"><svg viewBox="0 0 24 24"><path d="M20 12H4 M11 5L4 12L11 19"/></svg></button>
+ <button id="next" aria-label="Next slide"><svg viewBox="0 0 24 24"><path d="M4 12H20 M13 5L20 12L13 19"/></svg></button>
+</footer>
+<dialog></dialog>
+<script>SCRIPT_HERE</script>
+</body></html>

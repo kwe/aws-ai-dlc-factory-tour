@@ -1,0 +1,49 @@
+;FFMETADATA1
+title=The AI-DLC Factory | AWS AI-DLC v1
+artist=Maya
+comment=An animated tour of the AI-driven development life cycle, narrated by a synthetic voice.
+[CHAPTER]
+TIMEBASE=1/24
+START=0
+END=271
+title=01   The AI-DLC Factory
+[CHAPTER]
+TIMEBASE=1/24
+START=271
+END=700
+title=02   The human review loop
+[CHAPTER]
+TIMEBASE=1/24
+START=700
+END=1070
+title=03   The work order
+[CHAPTER]
+TIMEBASE=1/24
+START=1070
+END=1421
+title=04   The production plan
+[CHAPTER]
+TIMEBASE=1/24
+START=1421
+END=1777
+title=05   The assembly bench
+[CHAPTER]
+TIMEBASE=1/24
+START=1777
+END=2177
+title=06   The code review
+[CHAPTER]
+TIMEBASE=1/24
+START=2177
+END=2508
+title=07   The inspection gate
+[CHAPTER]
+TIMEBASE=1/24
+START=2508
+END=2866
+title=08   Production monitoring
+[CHAPTER]
+TIMEBASE=1/24
+START=2866
+END=3244
+title=09   The release record

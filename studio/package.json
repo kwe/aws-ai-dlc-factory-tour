@@ -1,0 +1,20 @@
+{
+  "name": "studio",
+  "version": "1.0.0",
+  "description": "The AI-DLC Factory, a self-contained Three.js presentation",
+  "scripts": {
+    "build": "node build.mjs",
+    "render": "node export.mjs 26 0 && node export.mjs 15 1 2 3 4 5 6 7 8"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "esbuild": "^0.28.2",
+    "playwright": "^1.66.0",
+    "three": "^0.180.0"
+  },
+  "private": true
+}
